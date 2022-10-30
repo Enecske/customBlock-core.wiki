@@ -19,5 +19,5 @@ You can add blocks via two ways:
 
 ### Block features
 - Block Entities
-- Sitting behavior
+- Sitting Behavior
 - Item Display
